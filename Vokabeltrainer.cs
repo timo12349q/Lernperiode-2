@@ -1,4 +1,7 @@
-﻿Console.WriteLine("Vokabeltrainer Französisch");
+﻿using System;
+using System.Collections.Generic;
+
+Console.WriteLine("Vokabeltrainer Französisch");
 Console.WriteLine("Aus welcher Lektion möchten Sie Vokabeln lernen? (Lektion 3 entrée, Lektion 3 A, Lektion 3 B, Lektion 4 E, Lektion 4 A, Lektion 4 B)");
 string lektion = Console.ReadLine();
 Console.WriteLine();
@@ -124,9 +127,12 @@ else
     Console.ReadKey();
     return;
 }
+
 Console.ReadKey();
 Console.WriteLine();
+
 int punkte = 0;
+List<int> falsch = new List<int>();
 
 for (int i = 0; i < fragen.Length; i++)
 {
@@ -138,16 +144,81 @@ for (int i = 0; i < fragen.Length; i++)
     {
         Console.ForegroundColor = ConsoleColor.Green;
         Console.WriteLine("Richtig!");
-        Console.ResetColor();   
+        Console.ResetColor();
         punkte++;
     }
     else
     {
-       Console.ForegroundColor = ConsoleColor.Red;  
+        Console.ForegroundColor = ConsoleColor.Red;
         Console.WriteLine("Falsch. Richtig wäre: " + antworten[i]);
         Console.ResetColor();
+        falsch.Add(i);
     }
+
     Console.WriteLine();
 }
+
+if (falsch.Count > 0)
+{
+    Console.WriteLine("Jetzt werden die falsch beantworteten Vokabeln nochmals abgefragt.");
+    Console.WriteLine();
+
+    foreach (int index in falsch)
+    {
+        bool richtig = false;
+
+        while (richtig == false)
+        {
+            Console.WriteLine("Deutsch: " + fragen[index]);
+            Console.Write("Französisch: ");
+            string eingabe = Console.ReadLine();
+
+            if (eingabe.Trim().ToLower() == antworten[index].ToLower())
+            {
+                Console.ForegroundColor = ConsoleColor.Green;
+                Console.WriteLine("Richtig! Gut gemacht!");
+                Console.ResetColor();
+                richtig = true;
+            }
+            else
+            {
+                Console.ForegroundColor = ConsoleColor.Red;
+                Console.WriteLine("Leider falsch. Versuche es nochmals!");
+                Console.ResetColor();
+            }
+
+            Console.WriteLine();
+        }
+    }
+}
+
+double endProzent = (double)punkte / fragen.Length * 100;
+
+Console.WriteLine("================================");
+Console.WriteLine("Lernen abgeschlossen!");
 Console.WriteLine("Punktzahl: " + punkte + " von " + fragen.Length);
+Console.WriteLine("Prozent: " + endProzent.ToString("F1") + "%");
+Console.WriteLine();
+
+if (endProzent >= 90)
+{
+    Console.ForegroundColor = ConsoleColor.Green;
+    Console.WriteLine("Ausgezeichnet! Du beherrschst die Vokabeln sehr gut!");
+}
+else if (endProzent >= 70)
+{
+    Console.ForegroundColor = ConsoleColor.Yellow;
+    Console.WriteLine("Gut gemacht! Du bist auf einem guten Weg!");
+}
+else if (endProzent >= 50)
+{
+    Console.WriteLine("Nicht schlecht, aber übe noch ein wenig!");
+}
+else
+{
+    Console.ForegroundColor = ConsoleColor.Red;
+    Console.WriteLine("Übe weiter! Mit etwas Training schaffst du das!");
+}
+
+Console.ResetColor();
 Console.ReadKey();
