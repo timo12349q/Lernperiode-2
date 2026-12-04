@@ -79,5 +79,17 @@ Heute habe ich die 2 Lektionen eingefügt.
 Ich habe programmiert, dass im Programm die neuen Lektionen ausgewählt werden können. Wenn richtig wird das Feedback in grün angegeben und wenn falsch in rot.
 
 # 4.12.2026
-- [ ] Falsch eingegebene Vokabeln sollen nochmals abgefragt werden.
-- [ ] Das Programm soll ein besseres Feedback geben und es soll eine Prozentanzeige haben.
+- [x] Falsch eingegebene Vokabeln sollen nochmals abgefragt werden.
+- [x] Das Programm soll ein besseres Feedback geben und es soll eine Prozentanzeige haben.
+
+Ich habe programmiert, dass das Programm falsch eingegebene Vokabeln nochmals abfragt. Das Programm gibt jetzt zu einem bestimmten Prozentzahl erreicht hat eine bestimmtes Feedback gibt.
+
+
+# HA auf den 11.12.2026
+- [ ] Das Programm soll die Vokabeln in einer Random Reihenfolge abfragen.
+
+
+# 11.12.2026
+- [ ] Man soll die Lektion wiederholen können ohne das Programm neu starten zu müssen.
+- [ ] Programmieren, dass man die Lernrichtung wählen kann, also von deutsch auf französisch und umgekehrt.
+- [ ] Programmieren, dass man wenn man eine Vokabel nicht weiss diese überspringen kann.
