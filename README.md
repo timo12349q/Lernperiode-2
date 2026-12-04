@@ -76,6 +76,8 @@ Heute habe ich die 2 Lektionen eingefügt.
 - [x] Programmieren, dass die neu eingefügten Lektionen auch ausgewählt werden können.
 - [x] Programmieren, dass falsche Antworten mit roter Farbe angezeigt werden und richtige mir grüner Farbe.
 
+Ich habe programmiert, dass im Programm die neuen Lektionen ausgewählt werden können. Wenn richtig wird das Feedback in grün angegeben und wenn falsch in rot.
+
 # 4.12.2026
 - [ ] Falsch eingegebene Vokabeln sollen nochmals abgefragt werden.
 - [ ] Das Programm soll ein besseres Feedback geben und es soll eine Prozentanzeige haben.
