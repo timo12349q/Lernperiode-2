@@ -73,8 +73,8 @@ Ich habe die Lektion eingefügt.
 Heute habe ich die 2 Lektionen eingefügt.
 
 # HA auf den 4.12.2026
-- [ ] Programmieren, dass die neu eingefügten Lektionen auch ausgewählt werden können.
-- [ ] Programmieren, dass die Vokabeln random abgefragt werden.
+- [x] Programmieren, dass die neu eingefügten Lektionen auch ausgewählt werden können.
+- [x] Programmieren, dass die Vokabeln random abgefragt werden.
 
 # 4.12.2026
 - [ ] Falsch eingegebene Vokabeln sollen nochmals abgefragt werden.
