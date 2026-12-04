@@ -74,7 +74,7 @@ Heute habe ich die 2 Lektionen eingefügt.
 
 # HA auf den 4.12.2026
 - [x] Programmieren, dass die neu eingefügten Lektionen auch ausgewählt werden können.
-- [x] Programmieren, dass die Vokabeln random abgefragt werden.
+- [x] Programmieren, dass falsche Antworten mit roter Farbe angezeigt werden und richtige mir grüner Farbe.
 
 # 4.12.2026
 - [ ] Falsch eingegebene Vokabeln sollen nochmals abgefragt werden.
