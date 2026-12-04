@@ -1,9 +1,9 @@
 ﻿Console.WriteLine("Vokabeltrainer Französisch");
-Console.WriteLine("Aus welcher Lektion möchten Sie Vokabeln lernen? (Lektion 3 E, Lektion 3 A, Lektion 3 B, Lektion 4 E, Lektion 4 A, Lektion 4 B)");
+Console.WriteLine("Aus welcher Lektion möchten Sie Vokabeln lernen? (Lektion 3 entrée, Lektion 3 A, Lektion 3 B, Lektion 4 E, Lektion 4 A, Lektion 4 B)");
 string lektion = Console.ReadLine();
 Console.WriteLine();
 Console.WriteLine("Deine Auswahlen:");
-Console.WriteLine("===== Lektion: " + lektion + "=====");
+Console.WriteLine("Lektion: " + lektion);
 Console.WriteLine();
 Console.WriteLine("Drücke eine Taste, um mit dem Lernen zu beginnen.");
 
@@ -88,7 +88,7 @@ string[] antworten;
 
 string auswahl = lektion.ToLower().Trim();
 
-if (auswahl == "lektion 3 e")
+if (auswahl == "lektion 3 entrée" || auswahl == "lektion 3 entree")
 {
     fragen = deutsch;
     antworten = französisch;
@@ -108,7 +108,16 @@ else if (auswahl == "lektion 4 e")
     fragen = deutsch4E;
     antworten = französisch4E;
 }
-
+else if (auswahl == "lektion 4 a")
+{
+    fragen = deutsch4A;
+    antworten = französisch4A;
+}
+else if (auswahl == "lektion 4 b")
+{
+    fragen = deutsch4B;
+    antworten = französisch4B;
+}
 else
 {
     Console.WriteLine("Ungültige Eingabe. Bitte starte das Programm neu.");
@@ -129,18 +138,16 @@ for (int i = 0; i < fragen.Length; i++)
     {
         Console.ForegroundColor = ConsoleColor.Green;
         Console.WriteLine("Richtig!");
-        Console.ResetColor();
+        Console.ResetColor();   
         punkte++;
     }
     else
     {
-        Console.ForegroundColor = ConsoleColor.Red;
+       Console.ForegroundColor = ConsoleColor.Red;  
         Console.WriteLine("Falsch. Richtig wäre: " + antworten[i]);
-        Console.ResetColor ();
+        Console.ResetColor();
     }
     Console.WriteLine();
 }
-Console.WriteLine();
-Console.WriteLine();
-Console.WriteLine("===== Deine erreichte Punktzahl ist: " + punkte + " von " + fragen.Length + "=====");
+Console.WriteLine("Punktzahl: " + punkte + " von " + fragen.Length);
 Console.ReadKey();
