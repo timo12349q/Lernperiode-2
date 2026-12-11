@@ -129,113 +129,126 @@ else
     return;
 }
 
-Console.ReadKey();
-Console.WriteLine();
+string wiederholen;
 
-int punkte = 0;
-List<int> falsch = new List<int>();
-
-Random random = new Random();
-List<int> reihenfolge = new List<int>();
-
-for (int i = 0; i < fragen.Length; i++)
+do
 {
-    reihenfolge.Add(i);
-}
+    Console.ReadKey();
+    Console.WriteLine();
 
-for (int i = reihenfolge.Count - 1; i > 0; i--)
-{
-    int zufall = random.Next(i + 1);
-    int temp = reihenfolge[i];
-    reihenfolge[i] = reihenfolge[zufall];
-    reihenfolge[zufall] = temp;
-}
+    int punkte = 0;
+    List<int> falsch = new List<int>();
 
-foreach (int i in reihenfolge)
-{
-    Console.WriteLine("Deutsch: " + fragen[i]);
-    Console.Write("Französisch: ");
-    string eingabe = Console.ReadLine();
+    Random random = new Random();
+    List<int> reihenfolge = new List<int>();
 
-    if (eingabe.Trim().ToLower() == antworten[i].ToLower())
+    for (int i = 0; i < fragen.Length; i++)
+    {
+        reihenfolge.Add(i);
+    }
+
+    for (int i = reihenfolge.Count - 1; i > 0; i--)
+    {
+        int zufall = random.Next(i + 1);
+        int temp = reihenfolge[i];
+        reihenfolge[i] = reihenfolge[zufall];
+        reihenfolge[zufall] = temp;
+    }
+
+    foreach (int i in reihenfolge)
+    {
+        Console.WriteLine("Deutsch: " + fragen[i]);
+        Console.Write("Französisch: ");
+        string eingabe = Console.ReadLine();
+
+        if (eingabe.Trim().ToLower() == antworten[i].ToLower())
+        {
+            Console.ForegroundColor = ConsoleColor.Green;
+            Console.WriteLine("Richtig!");
+            Console.ResetColor();
+            punkte++;
+        }
+        else
+        {
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.WriteLine("Falsch. Richtig wäre: " + antworten[i]);
+            Console.ResetColor();
+            falsch.Add(i);
+        }
+
+        Console.WriteLine();
+    }
+
+    if (falsch.Count > 0)
+    {
+        Console.WriteLine("Jetzt werden die falsch beantworteten Vokabeln nochmals abgefragt.");
+        Console.WriteLine();
+
+        foreach (int index in falsch)
+        {
+            bool richtig = false;
+
+            while (richtig == false)
+            {
+                Console.WriteLine("Deutsch: " + fragen[index]);
+                Console.Write("Französisch: ");
+                string eingabe = Console.ReadLine();
+
+                if (eingabe.Trim().ToLower() == antworten[index].ToLower())
+                {
+                    Console.ForegroundColor = ConsoleColor.Green;
+                    Console.WriteLine("Richtig! Gut gemacht!");
+                    Console.ResetColor();
+                    richtig = true;
+                }
+                else
+                {
+                    Console.ForegroundColor = ConsoleColor.Red;
+                    Console.WriteLine("Leider falsch. Versuche es nochmals!");
+                    Console.ResetColor();
+                }
+
+                Console.WriteLine();
+            }
+        }
+    }
+
+    double endProzent = (double)punkte / fragen.Length * 100;
+
+    Console.WriteLine("================================");
+    Console.WriteLine("Lernen abgeschlossen!");
+    Console.WriteLine("Punktzahl: " + punkte + " von " + fragen.Length);
+    Console.WriteLine("Prozent: " + endProzent.ToString("F1") + "%");
+    Console.WriteLine();
+
+    if (endProzent >= 90)
     {
         Console.ForegroundColor = ConsoleColor.Green;
-        Console.WriteLine("Richtig!");
-        Console.ResetColor();
-        punkte++;
+        Console.WriteLine("Ausgezeichnet! Du beherrschst die Vokabeln sehr gut!");
+    }
+    else if (endProzent >= 70)
+    {
+        Console.ForegroundColor = ConsoleColor.Yellow;
+        Console.WriteLine("Gut gemacht! Du bist auf einem guten Weg!");
+    }
+    else if (endProzent >= 50)
+    {
+        Console.WriteLine("Nicht schlecht, aber übe noch ein wenig!");
     }
     else
     {
         Console.ForegroundColor = ConsoleColor.Red;
-        Console.WriteLine("Falsch. Richtig wäre: " + antworten[i]);
-        Console.ResetColor();
-        falsch.Add(i);
+        Console.WriteLine("Übe weiter! Mit etwas Training schaffst du das!");
     }
 
+    Console.ResetColor();
+    Console.ReadKey();
+
     Console.WriteLine();
-}
+    Console.WriteLine("Möchtest du die Lektion wiederholen? (j/n)");
+    wiederholen = Console.ReadLine().ToLower().Trim();
 
-if (falsch.Count > 0)
-{
-    Console.WriteLine("Jetzt werden die falsch beantworteten Vokabeln nochmals abgefragt.");
-    Console.WriteLine();
+} while (wiederholen == "j");
 
-    foreach (int index in falsch)
-    {
-        bool richtig = false;
-
-        while (richtig == false)
-        {
-            Console.WriteLine("Deutsch: " + fragen[index]);
-            Console.Write("Französisch: ");
-            string eingabe = Console.ReadLine();
-
-            if (eingabe.Trim().ToLower() == antworten[index].ToLower())
-            {
-                Console.ForegroundColor = ConsoleColor.Green;
-                Console.WriteLine("Richtig! Gut gemacht!");
-                Console.ResetColor();
-                richtig = true;
-            }
-            else
-            {
-                Console.ForegroundColor = ConsoleColor.Red;
-                Console.WriteLine("Leider falsch. Versuche es nochmals!");
-                Console.ResetColor();
-            }
-
-            Console.WriteLine();
-        }
-    }
-}
-
-double endProzent = (double)punkte / fragen.Length * 100;
-
-Console.WriteLine("================================");
-Console.WriteLine("Lernen abgeschlossen!");
-Console.WriteLine("Punktzahl: " + punkte + " von " + fragen.Length);
-Console.WriteLine("Prozent: " + endProzent.ToString("F1") + "%");
-Console.WriteLine();
-
-if (endProzent >= 90)
-{
-    Console.ForegroundColor = ConsoleColor.Green;
-    Console.WriteLine("Ausgezeichnet! Du beherrschst die Vokabeln sehr gut!");
-}
-else if (endProzent >= 70)
-{
-    Console.ForegroundColor = ConsoleColor.Yellow;
-    Console.WriteLine("Gut gemacht! Du bist auf einem guten Weg!");
-}
-else if (endProzent >= 50)
-{
-    Console.WriteLine("Nicht schlecht, aber übe noch ein wenig!");
-}
-else
-{
-    Console.ForegroundColor = ConsoleColor.Red;
-    Console.WriteLine("Übe weiter! Mit etwas Training schaffst du das!");
-}
-
-Console.ResetColor();
+Console.WriteLine("Programm beendet.");
 Console.ReadKey();
