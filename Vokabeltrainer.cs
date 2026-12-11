@@ -1,4 +1,5 @@
-﻿using System;
+﻿
+using System;
 using System.Collections.Generic;
 
 Console.WriteLine("Vokabeltrainer Französisch");
@@ -134,7 +135,23 @@ Console.WriteLine();
 int punkte = 0;
 List<int> falsch = new List<int>();
 
+Random random = new Random();
+List<int> reihenfolge = new List<int>();
+
 for (int i = 0; i < fragen.Length; i++)
+{
+    reihenfolge.Add(i);
+}
+
+for (int i = reihenfolge.Count - 1; i > 0; i--)
+{
+    int zufall = random.Next(i + 1);
+    int temp = reihenfolge[i];
+    reihenfolge[i] = reihenfolge[zufall];
+    reihenfolge[zufall] = temp;
+}
+
+foreach (int i in reihenfolge)
 {
     Console.WriteLine("Deutsch: " + fragen[i]);
     Console.Write("Französisch: ");
