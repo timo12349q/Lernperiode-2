@@ -25,6 +25,7 @@ Heute habe ich einen einen Number Guesser programmiert. Das Programm sagt nach d
 
 # HA auf den 30.10.2026
 - [x] Das Programm soll, mit einem Betrag, der der Nutzer durchschnittich braucht berechnen.
+
 Ich habe programmiert, dass das Programm ausgibt wie viel Geld der Nutzer durchschnittlich in zum Beispiel einer Woche zur Verfügung hat.
 
 # 30.10.2026
@@ -94,5 +95,17 @@ Das Programm fragt jetzt die Vokabeln aus der vom Nutzer gewünschten Lektion in
 
 # 11.12.2026
 
-- [ ] Programmieren, dass man die Lernrichtung wählen kann, also von deutsch auf französisch und umgekehrt.
-- [ ] Programmieren, dass man wenn man eine Vokabel nicht weiss diese überspringen kann.
+- [x] Programmieren, dass man die Lernrichtung wählen kann, also von deutsch auf französisch und umgekehrt.
+- [x] Programmieren, dass man wenn man eine Vokabel nicht weiss diese überspringen kann.
+
+Ich habe programmiert, dass man wenn man eine Vokabel nicht weiss diese überspringen kann und dass man wählen kann, ob man die Vokabeln von deutsch auf französisch oder von französisch auf deutsch lernen kann.
+
+
+# 18.12.2026
+
+- [ ] Ändern, dass falsch eingegebene Vokabeln nicht mehr so oft abgefragt werden bis sie richtig sind.
+- [ ] Versuchen Lernkarten für die Vokabeln einzufügen, falls man sie noch nicht kennt.
+- [ ] Der Nutzer soll Vokabeln markieren, die er am Ende gezielt lernen möchte.
+- [ ] Lektionen sollen gemischt werden können.
+- [ ] Der Nutzer soll bestimmte Vokabeln suchen können.
+- [ ] Abschluss des Projekts (Dokumentation, Reflektion).
