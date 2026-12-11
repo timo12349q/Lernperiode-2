@@ -87,11 +87,12 @@ Ich habe programmiert, dass das Programm falsch eingegebene Vokabeln nochmals ab
 
 # HA auf den 11.12.2026
 - [x] Das Programm soll die Vokabeln in einer Random Reihenfolge abfragen.
+- [ ] Man soll die Lektion wiederholen können ohne das Programm neu starten zu müssen.
 
-Das Programm fragt jetzt die Vokabeln aus der vom Nutzer gewünschten Lektion in einer Random Reihenfolge ab.
+Das Programm fragt jetzt die Vokabeln aus der vom Nutzer gewünschten Lektion in einer Random Reihenfolge ab. Man kann jetzt die Lektion wiederholen.
 
 
 # 11.12.2026
-- [ ] Man soll die Lektion wiederholen können ohne das Programm neu starten zu müssen.
+
 - [ ] Programmieren, dass man die Lernrichtung wählen kann, also von deutsch auf französisch und umgekehrt.
 - [ ] Programmieren, dass man wenn man eine Vokabel nicht weiss diese überspringen kann.
