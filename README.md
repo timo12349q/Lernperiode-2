@@ -116,10 +116,15 @@ Ich habe programmiert, dass man wenn man eine Vokabel nicht weiss diese überspr
 Heute habe ich programmiert, dass Vokabeln nur noch einmal abgefragt werden. Der Nutzer kann jetzt auch Vokabeln markieren. Lektionen können nur auch gemischt werden. Der Nutzer kann jetzt auch Vokabeln am Anfang des Programmes suchen.
 
 
-# Fertiges Projekt
+## Fertiges Projekt
 <img width="941" height="470" alt="image" src="https://github.com/user-attachments/assets/b628f36a-d89d-460e-99e0-84052469163d" />
 <img width="942" height="472" alt="image" src="https://github.com/user-attachments/assets/395d7c5d-d216-42d6-b3ae-71bb4f232c7f" />
 
 
 
-# Reflexion
+## Reflexion
+
+In dieser Lernperiode habe ich zuerst mit dem Number Guesser angefangen und danach einen Taschengeld Rechner programmiert. Später habe ich mich für ein neues Projekt entschieden und mit dem Französisch Vokabeltrainer begonnen. Dabei habe ich immer wieder neue Funktionen hinzugefügt und das Programm Schritt für Schritt erweitert.
+
+Während der Arbeit am Vokabeltrainer habe ich gemerkt, dass ich viele Dinge schon kannte, weil ich die vorher schon gelernt habe, diese anzuwenden. Ich habe zwischendurch Fehler gemacht, die ich dann finden und beheben musste. Dabei habe ich gelernt, geduldig zu bleiben und verschiedene Lösungen auszuprobieren.
+Für die nächste Lernperiode möchte ich versuchen, noch selbstständiger zu arbeiten und neue Sachen auszuprobieren. Ausserdem möchte ich meinen Code noch besser verstehen, damit ich genau weiss was wie im Programm funktioniert. 
