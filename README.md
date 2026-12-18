@@ -107,10 +107,18 @@ Ich habe programmiert, dass man wenn man eine Vokabel nicht weiss diese überspr
 # 18.12.2026
 
 - [x] Ändern, dass falsch eingegebene Vokabeln nicht mehr so oft abgefragt werden bis sie richtig sind.
-- [ ] Versuchen Lernkarten für die Vokabeln einzufügen, falls man sie noch nicht kennt.
+- [ ] Versuchen Lernkarten für die Vokabeln einzufügen.
 - [x] Der Nutzer soll Vokabeln markieren, die er am Ende gezielt lernen möchte.
 - [x] Lektionen sollen gemischt werden können.
 - [x] Der Nutzer soll bestimmte Vokabeln suchen können.
 - [ ] Abschluss des Projekts (Dokumentation, Reflektion).
 
 Heute habe ich programmiert, dass Vokabeln nur noch einmal abgefragt werden. Der Nutzer kann jetzt auch Vokabeln markieren. Lektionen können nur auch gemischt werden. Der Nutzer kann jetzt auch Vokabeln am Anfang des Programmes suchen.
+
+
+# Fertiges Projekt
+<img width="941" height="470" alt="image" src="https://github.com/user-attachments/assets/b628f36a-d89d-460e-99e0-84052469163d" />
+
+
+
+# Reflexion
