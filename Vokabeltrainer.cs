@@ -366,3 +366,4 @@ do
 } while (wiederholen == "j");
 
 Console.WriteLine("Programm beendet.");
+Console.ReadKey();
