@@ -6,7 +6,7 @@
 
 Grob-Planung
 Wo stehen Sie mit Ihren Noten? In welchen Modulen waren Sie besonders stark; in welchen sind die ungenügend? Welche davon sind besonders wichtig?
-Was wäre ein geeignetes Projekt für diese LP1? 
+Was wäre ein geeignetes Projekt für diese LP2? 
 
 Ich möchte als ein neues Projekt einen Taschengeld Rechner machen.
 
