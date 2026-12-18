@@ -118,6 +118,7 @@ Heute habe ich programmiert, dass Vokabeln nur noch einmal abgefragt werden. Der
 
 # Fertiges Projekt
 <img width="941" height="470" alt="image" src="https://github.com/user-attachments/assets/b628f36a-d89d-460e-99e0-84052469163d" />
+<img width="942" height="472" alt="image" src="https://github.com/user-attachments/assets/395d7c5d-d216-42d6-b3ae-71bb4f232c7f" />
 
 
 
